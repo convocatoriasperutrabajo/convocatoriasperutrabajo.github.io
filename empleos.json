@@ -9,31 +9,13 @@
     "numero_convocatoria": "LI-456A0B9C45",
     "vacantes": "1",
     "remuneracion": "No especificado",
-    "fecha_inicio": "11/12/2026",
-    "fecha_fin": "18/12/2026",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/jefe-de-recursos-humanos-at-jrm-soluciones-integrales-de-almacenamiento-4501096049",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/jefe-de-recursos-humanos-at-jrm-soluciones-integrales-de-almacenamiento-4501096049",
-    "detalle_entidad": "Hace 6 días",
+    "detalle_entidad": "Hace 1 semana",
     "id": "efd3f2bbf652c82ae911"
-  },
-  {
-    "titulo": "Jefe de Producción (Metalmecánica)",
-    "entidad": "JRM | Soluciones Integrales de Almacenamiento",
-    "ubicacion": "Chilca, Lima, Perú",
-    "departamento": "LIMA",
-    "provincia": "CAÑETE",
-    "distrito": "CHILCA",
-    "numero_convocatoria": "LI-723460A2FC",
-    "vacantes": "1",
-    "remuneracion": "No especificado",
-    "fecha_inicio": "16/12/2026",
-    "fecha_fin": "23/12/2026",
-    "fuente": "LinkedIn",
-    "url_oficial": "https://pe.linkedin.com/jobs/view/jefe-de-producci%C3%B3n-metalmec%C3%A1nica-at-jrm-soluciones-integrales-de-almacenamiento-4503007600",
-    "url_postulacion": "https://pe.linkedin.com/jobs/view/jefe-de-producci%C3%B3n-metalmec%C3%A1nica-at-jrm-soluciones-integrales-de-almacenamiento-4503007600",
-    "detalle_entidad": "Hace 1 día",
-    "id": "f91ca0d3355caabb77df"
   },
   {
     "titulo": "Asesor(a) De Negocios Con/Sin Experiencia Agencia Imperial Cañete",
@@ -50,7 +32,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/asesor-a-de-negocios-con-sin-experiencia-agencia-imperial-ca%C3%B1ete-at-caja-huancayo-4501723392",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/asesor-a-de-negocios-con-sin-experiencia-agencia-imperial-ca%C3%B1ete-at-caja-huancayo-4501723392",
-    "detalle_entidad": "Hace 5 días",
+    "detalle_entidad": "Hace 1 semana",
     "id": "e59869d3d4e19c5e6dd2"
   },
   {
@@ -68,7 +50,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-havaianas-boulevard-asia-at-gretel-international-4502299103",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-havaianas-boulevard-asia-at-gretel-international-4502299103",
-    "detalle_entidad": "Hace 2 días",
+    "detalle_entidad": "Hace 4 días",
     "id": "4532a77887bacae1e9af"
   },
   {
@@ -86,8 +68,62 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/monitor-de-almac%C3%A9n-planta-chilca-y-lima-at-talento-pmp-4494406614",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/monitor-de-almac%C3%A9n-planta-chilca-y-lima-at-talento-pmp-4494406614",
-    "detalle_entidad": "Hace 22 horas",
+    "detalle_entidad": "Hace 2 días",
     "id": "7056b40e7a68fd9e4c52"
+  },
+  {
+    "titulo": "Mozo/a",
+    "entidad": "INVERSIONES REIXA SAC - DELICASS",
+    "ubicacion": "Asia, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "ASIA",
+    "numero_convocatoria": "LI-179D10CFD2",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "19/12/2026",
+    "fecha_fin": "26/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/mozo-a-at-inversiones-reixa-sac-delicass-4504310263",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/mozo-a-at-inversiones-reixa-sac-delicass-4504310263",
+    "detalle_entidad": "Hace 17 horas",
+    "id": "a31212399ea8894abd88"
+  },
+  {
+    "titulo": "WOW Asesor de Ventas en Campo S/1,230 Fijo + Comisiones Ilimitadas y Bonos Semanales",
+    "entidad": "Grupo Impulsate",
+    "ubicacion": "San Vicente de Cañete, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "SAN VICENTE DE CAÑETE",
+    "numero_convocatoria": "LI-8A4F89FCB0",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/wow-asesor-de-ventas-en-campo-s-1-230-fijo-%2B-comisiones-ilimitadas-y-bonos-semanales-at-grupo-impulsate-4500620722",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/wow-asesor-de-ventas-en-campo-s-1-230-fijo-%2B-comisiones-ilimitadas-y-bonos-semanales-at-grupo-impulsate-4500620722",
+    "detalle_entidad": "Hace 1 semana",
+    "id": "799be322bed60aa966d0"
+  },
+  {
+    "titulo": "Buscamos Vendedor en Campo WOW al mes Fijo 1,230 + Bonos Semanales + Comisiones Ilimitadas",
+    "entidad": "Grupo Impulsate",
+    "ubicacion": "San Vicente de Cañete, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "SAN VICENTE DE CAÑETE",
+    "numero_convocatoria": "LI-E4545C1C3A",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/buscamos-vendedor-en-campo-wow-al-mes-fijo-1-230-%2B-bonos-semanales-%2B-comisiones-ilimitadas-at-grupo-impulsate-4498943481",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/buscamos-vendedor-en-campo-wow-al-mes-fijo-1-230-%2B-bonos-semanales-%2B-comisiones-ilimitadas-at-grupo-impulsate-4498943481",
+    "detalle_entidad": "Hace 1 semana",
+    "id": "874b6c46921c8f9d1d47"
   },
   {
     "titulo": "Traductor",
@@ -104,7 +140,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/traductor-at-keda-industrial-group-co-ltd-4502791164",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/traductor-at-keda-industrial-group-co-ltd-4502791164",
-    "detalle_entidad": "Hace 1 día",
+    "detalle_entidad": "Hace 3 días",
     "id": "06e1a9337a27f50036d9"
   },
   {
@@ -122,7 +158,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/promotor-a-de-ventas-ca%C3%B1ete-%C2%A1descansa-2d-a-la-semana%21-planilla-sueldo-%2B-comisiones-at-la-tinka-4501716559",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/promotor-a-de-ventas-ca%C3%B1ete-%C2%A1descansa-2d-a-la-semana%21-planilla-sueldo-%2B-comisiones-at-la-tinka-4501716559",
-    "detalle_entidad": "Hace 5 días",
+    "detalle_entidad": "Hace 1 semana",
     "id": "8444db623be274c1e0aa"
   },
   {
@@ -140,7 +176,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/ejecutivo-de-ventas-san-vicente-de-ca%C3%B1ete-at-financiera-qapaq-s-a-4501727183",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/ejecutivo-de-ventas-san-vicente-de-ca%C3%B1ete-at-financiera-qapaq-s-a-4501727183",
-    "detalle_entidad": "Hace 5 días",
+    "detalle_entidad": "Hace 1 semana",
     "id": "fec52eb709b036a1a374"
   },
   {
@@ -158,7 +194,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-fitpoint-asia-at-gretel-international-4502293303",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-fitpoint-asia-at-gretel-international-4502293303",
-    "detalle_entidad": "Hace 2 días",
+    "detalle_entidad": "Hace 4 días",
     "id": "09329bddff3105ebcbfb"
   },
   {
@@ -176,7 +212,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/ayudante-general-at-globalplast-s-a-c-4503002972",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/ayudante-general-at-globalplast-s-a-c-4503002972",
-    "detalle_entidad": "Hace 1 día",
+    "detalle_entidad": "Hace 3 días",
     "id": "33c4c08ad004853d783c"
   },
   {
@@ -194,7 +230,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/ingeniero-de-obra-ca%C3%B1ete-ing-civil-inmobiliaria-at-inversiones-el-pino-4501706926",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/ingeniero-de-obra-ca%C3%B1ete-ing-civil-inmobiliaria-at-inversiones-el-pino-4501706926",
-    "detalle_entidad": "Hace 5 días",
+    "detalle_entidad": "Hace 1 semana",
     "id": "b1484f27386fbdefc3e1"
   },
   {
@@ -212,7 +248,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/asistente-de-planificaci%C3%B3n-de-transporte-at-keda-industrial-group-co-ltd-4502666182",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/asistente-de-planificaci%C3%B3n-de-transporte-at-keda-industrial-group-co-ltd-4502666182",
-    "detalle_entidad": "Hace 2 días",
+    "detalle_entidad": "Hace 4 días",
     "id": "3e899a7fe93061a394ec"
   },
   {
@@ -230,7 +266,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/asistente-de-eventos-at-club-de-regatas-lima-4501777297",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/asistente-de-eventos-at-club-de-regatas-lima-4501777297",
-    "detalle_entidad": "Hace 4 días",
+    "detalle_entidad": "Hace 6 días",
     "id": "00deb8e9270bb72f0316"
   },
   {
@@ -248,7 +284,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/choripaneros-as-wong-asia-vivanda-asia-ingreso-inmediato-at-deal-brand-4503205131",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/choripaneros-as-wong-asia-vivanda-asia-ingreso-inmediato-at-deal-brand-4503205131",
-    "detalle_entidad": "Hace 1 día",
+    "detalle_entidad": "Hace 3 días",
     "id": "bba178ff1fff8a0b1317"
   },
   {
@@ -266,7 +302,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/operador-maquinista-industrial-at-pacific-fruit-4495549419",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/operador-maquinista-industrial-at-pacific-fruit-4495549419",
-    "detalle_entidad": "Hace 3 días",
+    "detalle_entidad": "Hace 5 días",
     "id": "fa743bdd96a9f306d60d"
   },
   {
@@ -284,8 +320,44 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/operario-de-preparaci%C3%B3n-de-cucharas-at-bradken-4500917760",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/operario-de-preparaci%C3%B3n-de-cucharas-at-bradken-4500917760",
-    "detalle_entidad": "Hace 3 días",
+    "detalle_entidad": "Hace 5 días",
     "id": "cdfe6f0c9d017ad91e27"
+  },
+  {
+    "titulo": "Vendedor de Campo Canal Ferretero Zona Sur",
+    "entidad": "Cantol",
+    "ubicacion": "Mala, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "MALA",
+    "numero_convocatoria": "LI-BC2CBCF8B9",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "19/12/2026",
+    "fecha_fin": "26/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/vendedor-de-campo-canal-ferretero-zona-sur-at-cantol-s-a-c-4504346814",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/vendedor-de-campo-canal-ferretero-zona-sur-at-cantol-s-a-c-4504346814",
+    "detalle_entidad": "Hace 5 horas",
+    "id": "a7fea74059d4ab77c5ff"
+  },
+  {
+    "titulo": "Técnico de Transporte / Mineria / Chilca",
+    "entidad": "San Martín Contratistas Generales S.A.",
+    "ubicacion": "Chilca, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "CHILCA",
+    "numero_convocatoria": "LI-9B7B8472E5",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/t%C3%A9cnico-de-transporte-mineria-chilca-at-san-mart%C3%ADn-contratistas-generales-s-a-4499484428",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/t%C3%A9cnico-de-transporte-mineria-chilca-at-san-mart%C3%ADn-contratistas-generales-s-a-4499484428",
+    "detalle_entidad": "Hace 1 semana",
+    "id": "ad58b05e35991af08d75"
   },
   {
     "titulo": "Operador(a) CCTV para Cañete 12 horas turno rotativo",
@@ -297,31 +369,13 @@
     "numero_convocatoria": "LI-60E49C6767",
     "vacantes": "1",
     "remuneracion": "No especificado",
-    "fecha_inicio": "11/12/2026",
-    "fecha_fin": "18/12/2026",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/operador-a-cctv-para-ca%C3%B1ete-12-horas-turno-rotativo-at-boxer-security-4501092202",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/operador-a-cctv-para-ca%C3%B1ete-12-horas-turno-rotativo-at-boxer-security-4501092202",
-    "detalle_entidad": "Hace 6 días",
+    "detalle_entidad": "Hace 1 semana",
     "id": "9c703b0c818aec3ea4ae"
-  },
-  {
-    "titulo": "Analista de PCP Senior",
-    "entidad": "FUCSA - Fundición Chilca",
-    "ubicacion": "Chilca, Lima, Perú",
-    "departamento": "LIMA",
-    "provincia": "CAÑETE",
-    "distrito": "CHILCA",
-    "numero_convocatoria": "LI-89E5D9F10B",
-    "vacantes": "1",
-    "remuneracion": "No especificado",
-    "fecha_inicio": "16/12/2026",
-    "fecha_fin": "23/12/2026",
-    "fuente": "LinkedIn",
-    "url_oficial": "https://pe.linkedin.com/jobs/view/analista-de-pcp-senior-at-fucsa-fundici%C3%B3n-chilca-4501180968",
-    "url_postulacion": "https://pe.linkedin.com/jobs/view/analista-de-pcp-senior-at-fucsa-fundici%C3%B3n-chilca-4501180968",
-    "detalle_entidad": "Hace 1 día",
-    "id": "c1598c7f54c8bbd0ba09"
   },
   {
     "titulo": "AUXILIAR DE CALIDAD",
@@ -338,7 +392,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/auxiliar-de-calidad-at-procesos-industriales-chilca-4501968790",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/auxiliar-de-calidad-at-procesos-industriales-chilca-4501968790",
-    "detalle_entidad": "Hace 3 días",
+    "detalle_entidad": "Hace 5 días",
     "id": "51b8e26c0306cb837caf"
   },
   {
@@ -356,8 +410,26 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/promotora-bloqueadores-solares-supermercado-zona-playas-trabaja-solo-fines-de-semana-at-eficacia-per%C3%BA-4503491823",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/promotora-bloqueadores-solares-supermercado-zona-playas-trabaja-solo-fines-de-semana-at-eficacia-per%C3%BA-4503491823",
-    "detalle_entidad": "Hace 5 horas",
+    "detalle_entidad": "Hace 2 días",
     "id": "04c633136af83b708d72"
+  },
+  {
+    "titulo": "Asesor Comercial Entel / Presencial en Cañete",
+    "entidad": "Netcall Group",
+    "ubicacion": "San Vicente de Cañete, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "SAN VICENTE DE CAÑETE",
+    "numero_convocatoria": "LI-01437EABA6",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "18/12/2026",
+    "fecha_fin": "25/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/asesor-comercial-entel-presencial-en-ca%C3%B1ete-at-netcall-group-4504102281",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/asesor-comercial-entel-presencial-en-ca%C3%B1ete-at-netcall-group-4504102281",
+    "detalle_entidad": "Hace 1 día",
+    "id": "4affe9df9cedb7583374"
   },
   {
     "titulo": "Médico Asistencial",
@@ -374,8 +446,26 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/m%C3%A9dico-asistencial-at-cl%C3%ADnica-santa-cruz-4501759031",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/m%C3%A9dico-asistencial-at-cl%C3%ADnica-santa-cruz-4501759031",
-    "detalle_entidad": "Hace 4 días",
+    "detalle_entidad": "Hace 6 días",
     "id": "623a3821b27925f6ef18"
+  },
+  {
+    "titulo": "Mercaderista e impulsadora (Temporada de verano)",
+    "entidad": "CERVECERIAS CUSCO",
+    "ubicacion": "Asia, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "ASIA",
+    "numero_convocatoria": "LI-C4621E1186",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "18/12/2026",
+    "fecha_fin": "25/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/mercaderista-e-impulsadora-temporada-de-verano-at-cervecerias-cusco-4503990706",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/mercaderista-e-impulsadora-temporada-de-verano-at-cervecerias-cusco-4503990706",
+    "detalle_entidad": "Hace 1 día",
+    "id": "2e25296ca9ca415eb88b"
   },
   {
     "titulo": "Instructor Mecánico Automotriz / Tiempo Parcial / Cañete",
@@ -392,7 +482,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/instructor-mec%C3%A1nico-automotriz-tiempo-parcial-ca%C3%B1ete-at-senati-4503415257",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/instructor-mec%C3%A1nico-automotriz-tiempo-parcial-ca%C3%B1ete-at-senati-4503415257",
-    "detalle_entidad": "Hace 17 horas",
+    "detalle_entidad": "Hace 2 días",
     "id": "f5c6a4a1aa32e8add1b1"
   },
   {
@@ -410,7 +500,7 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/instructor-electricidad-industrial-tiempo-parcial-ca%C3%B1ete-at-senati-4503092665",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/instructor-electricidad-industrial-tiempo-parcial-ca%C3%B1ete-at-senati-4503092665",
-    "detalle_entidad": "Hace 1 día",
+    "detalle_entidad": "Hace 3 días",
     "id": "461b915f5f2f9f367166"
   },
   {
@@ -428,26 +518,44 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/agente-de-seguridad-cerro-azul-ca%C3%B1ete-doce-horas-planilla-at-je-seguridad-integral-4501825323",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/agente-de-seguridad-cerro-azul-ca%C3%B1ete-doce-horas-planilla-at-je-seguridad-integral-4501825323",
-    "detalle_entidad": "Hace 3 días",
+    "detalle_entidad": "Hace 5 días",
     "id": "3da2d2903c3d7ec2259a"
   },
   {
-    "titulo": "Asistente de transporte, Pucusana",
-    "entidad": "森大企业集团",
+    "titulo": "Chofer A1/Valet Parking Part Time Boulevard Asia Temporada de Verano",
+    "entidad": "apparka",
+    "ubicacion": "Asia, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "ASIA",
+    "numero_convocatoria": "LI-2E70C74615",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "16/12/2026",
+    "fecha_fin": "23/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/chofer-a1-valet-parking-part-time-boulevard-asia-temporada-de-verano-at-apparka-4503086887",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/chofer-a1-valet-parking-part-time-boulevard-asia-temporada-de-verano-at-apparka-4503086887",
+    "detalle_entidad": "Hace 3 días",
+    "id": "7da27614c2881b391070"
+  },
+  {
+    "titulo": "Egresados Practicante Profesional Planta Chilca",
+    "entidad": "R&M Recursos Humanos S.A.C.",
     "ubicacion": "Chilca, Lima, Perú",
     "departamento": "LIMA",
     "provincia": "CAÑETE",
     "distrito": "CHILCA",
-    "numero_convocatoria": "LI-E4DD6F92DA",
+    "numero_convocatoria": "LI-E8E6C7AF2C",
     "vacantes": "1",
     "remuneracion": "No especificado",
-    "fecha_inicio": "11/12/2026",
-    "fecha_fin": "18/12/2026",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
     "fuente": "LinkedIn",
-    "url_oficial": "https://pe.linkedin.com/jobs/view/asistente-de-transporte-pucusana-at-sunda-enterprise-limited-4500155371",
-    "url_postulacion": "https://pe.linkedin.com/jobs/view/asistente-de-transporte-pucusana-at-sunda-enterprise-limited-4500155371",
-    "detalle_entidad": "Hace 6 días",
-    "id": "daf4b07a45b630dfb906"
+    "url_oficial": "https://pe.linkedin.com/jobs/view/egresados-practicante-profesional-planta-chilca-at-r-m-recursos-humanos-s-a-c-4499878434",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/egresados-practicante-profesional-planta-chilca-at-r-m-recursos-humanos-s-a-c-4499878434",
+    "detalle_entidad": "Hace 1 semana",
+    "id": "42f1dff46114a478b36b"
   },
   {
     "titulo": "Técnico electricista / post venta/ chilca y proyectos",
@@ -464,8 +572,26 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/t%C3%A9cnico-electricista-post-venta-chilca-y-proyectos-at-jrm-soluciones-integrales-de-almacenamiento-4502666438",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/t%C3%A9cnico-electricista-post-venta-chilca-y-proyectos-at-jrm-soluciones-integrales-de-almacenamiento-4502666438",
-    "detalle_entidad": "Hace 2 días",
+    "detalle_entidad": "Hace 4 días",
     "id": "607702f68a5d4b8105ac"
+  },
+  {
+    "titulo": "Asesor de Ventas en Campo WOW S/1,230 Fijo + Comisiones Ilimitadas y Bonos Semanales",
+    "entidad": "Grupo Impulsate",
+    "ubicacion": "San Vicente de Cañete, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "SAN VICENTE DE CAÑETE",
+    "numero_convocatoria": "LI-01CB614CEA",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/asesor-de-ventas-en-campo-wow-s-1-230-fijo-%2B-comisiones-ilimitadas-y-bonos-semanales-at-grupo-impulsate-4500615736",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/asesor-de-ventas-en-campo-wow-s-1-230-fijo-%2B-comisiones-ilimitadas-y-bonos-semanales-at-grupo-impulsate-4500615736",
+    "detalle_entidad": "Hace 1 semana",
+    "id": "7794108e41d228c33834"
   },
   {
     "titulo": "Ejecutivo de Ventas / Casas Asia",
@@ -482,7 +608,61 @@
     "fuente": "LinkedIn",
     "url_oficial": "https://pe.linkedin.com/jobs/view/ejecutivo-de-ventas-casas-asia-at-los-portales-4502670333",
     "url_postulacion": "https://pe.linkedin.com/jobs/view/ejecutivo-de-ventas-casas-asia-at-los-portales-4502670333",
-    "detalle_entidad": "Hace 2 días",
+    "detalle_entidad": "Hace 4 días",
     "id": "2dd8fc8426c3178af339"
+  },
+  {
+    "titulo": "Ejecutivo de ventas // Lotes // Monte alto (Asia)",
+    "entidad": "Los Portales",
+    "ubicacion": "Asia, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "ASIA",
+    "numero_convocatoria": "LI-D73DBB8562",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/ejecutivo-de-ventas-lotes-monte-alto-asia-at-los-portales-4501360500",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/ejecutivo-de-ventas-lotes-monte-alto-asia-at-los-portales-4501360500",
+    "detalle_entidad": "Hace 1 semana",
+    "id": "88ae389825fcf04c067f"
+  },
+  {
+    "titulo": "Promotor de Ventas WOW Campo Cañete / Con o sin experiencia",
+    "entidad": "Grupo Impulsate",
+    "ubicacion": "San Vicente de Cañete, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "SAN VICENTE DE CAÑETE",
+    "numero_convocatoria": "LI-512E749DAB",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "17/12/2026",
+    "fecha_fin": "24/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-wow-campo-ca%C3%B1ete-con-o-sin-experiencia-at-grupo-impulsate-4503498292",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-wow-campo-ca%C3%B1ete-con-o-sin-experiencia-at-grupo-impulsate-4503498292",
+    "detalle_entidad": "Hace 2 días",
+    "id": "f096378b0ef7099d22f6"
+  },
+  {
+    "titulo": "Promotor de Ventas WOW Campo Cañete / Con o sin experiencia",
+    "entidad": "Grupo Impulsate",
+    "ubicacion": "San Vicente de Cañete, Lima, Perú",
+    "departamento": "LIMA",
+    "provincia": "CAÑETE",
+    "distrito": "SAN VICENTE DE CAÑETE",
+    "numero_convocatoria": "LI-33FC31025E",
+    "vacantes": "1",
+    "remuneracion": "No especificado",
+    "fecha_inicio": "12/12/2026",
+    "fecha_fin": "19/12/2026",
+    "fuente": "LinkedIn",
+    "url_oficial": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-wow-campo-ca%C3%B1ete-con-o-sin-experiencia-at-grupo-impulsate-4501092209",
+    "url_postulacion": "https://pe.linkedin.com/jobs/view/promotor-de-ventas-wow-campo-ca%C3%B1ete-con-o-sin-experiencia-at-grupo-impulsate-4501092209",
+    "detalle_entidad": "Hace 1 semana",
+    "id": "21408b581a1e027f9a75"
   }
 ]
